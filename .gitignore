@@ -1,0 +1,22 @@
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups created by scripts
+*_backup_*/
+*.tar.gz
+
+# Editor
+.vscode/
+.idea/
+*.swp
